@@ -85,13 +85,22 @@ document.addEventListener('DOMContentLoaded', () => {
             const abstractDiv = trigger.nextElementSibling;
             trigger.classList.toggle('active');
             
+            const span = trigger.querySelector('span');
             if (trigger.classList.contains('active')) {
                 const contentHeight = abstractDiv.scrollHeight;
                 abstractDiv.style.maxHeight = contentHeight + 'px';
-                trigger.querySelector('span').textContent = 'Hide Abstract';
+                if (span.textContent.startsWith('Show')) {
+                    span.textContent = span.textContent.replace('Show', 'Hide');
+                } else {
+                    span.textContent = 'Hide Abstract';
+                }
             } else {
                 abstractDiv.style.maxHeight = '0px';
-                trigger.querySelector('span').textContent = 'Show Abstract';
+                if (span.textContent.startsWith('Hide')) {
+                    span.textContent = span.textContent.replace('Hide', 'Show');
+                } else {
+                    span.textContent = 'Show Abstract';
+                }
             }
         });
     });
