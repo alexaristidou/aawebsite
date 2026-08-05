@@ -132,6 +132,7 @@ def generate_pdf():
     story.append(Paragraph("(Dual Degree) MS in International Management <font color='#4a5568'>&nbsp;|&nbsp; 08/2021 - 07/2023</font>", item_subheader))
     story.append(Paragraph("&bull; GPA: 3.9 / 4.0", body_style))
     story.append(Paragraph("&bull; Graduated in top 10% of cohort, received Distinction award for academic performance", body_style))
+    story.append(Paragraph("&bull; Exchange at FGV EAESP in S&atilde;o Paulo, Brazil", body_style))
     story.append(Paragraph("&bull; CEMS Club Barcelona President", body_style))
     
     story.append(Spacer(1, 4))
@@ -141,22 +142,23 @@ def generate_pdf():
     story.append(Paragraph("&bull; First Class Honors (Top Classification) with highest overall grade in cohort", body_style))
     story.append(Paragraph("&bull; Ranked 1st out of 391-student cohort", body_style))
     story.append(Paragraph("&bull; Exchange student at University of Queensland, Australia", body_style))
+    story.append(Paragraph("&bull; Served as TA for Micro &amp; Macro Economics", body_style))
     
     # ACADEMIC RESEARCH EXPERIENCE
     add_section_header("ACADEMIC RESEARCH EXPERIENCE")
     
     story.append(Paragraph("Master's Thesis: Self-selection and social influence biases in reviewing behavior", item_header))
     story.append(Paragraph("University of Edinburgh - supervised by Dr. Jovan Vojnovic", item_subheader))
-    story.append(Paragraph("&bull; Processed Amazon reviews dataset (N &asymp; 600K) using NLP sentiment analysis and ordinal logistic models.", body_style))
+    story.append(Paragraph("&bull; Through a series of empirical analysis, including sentiment analysis, on a sample of reviews from Amazon.com, we examine how self-selection and social influence biases give rise to asymmetrically bimodal sampling distribution of ratings, closely resembling a J-curve shape. The results reveal that infrequent reviewers are driven by reciprocity, indicating that a greater proportion of their ratings are extreme with either 1* or 5* score. We further observe that reviewing behaviour is likely influenced by existing reviews through the mechanisms of conformity and anchoring.", body_style))
     
     story.append(Spacer(1, 4))
     story.append(Paragraph("Master's Thesis: Pricing performance and elasticity modeling in QSR Industry", item_header))
     story.append(Paragraph("ESADE Business School - supervised by Dr. Ignasi Alguer&oacute;", item_subheader))
-    story.append(Paragraph("&bull; Analyzed 3 years of sales/transaction data from 6,000 Burger King stores across EMEA.", body_style))
+    story.append(Paragraph("&bull; Analyzed 3 years of sales/transaction data from 6,000 QSR stores across EMEA.", body_style))
     
     story.append(Spacer(1, 4))
     story.append(Paragraph("Understanding Barriers and Improving Psychological Safety", item_header))
-    story.append(Paragraph("Restaurant Brands International & We Moving Stories", item_subheader))
+    story.append(Paragraph("We Moving Stories", item_subheader))
     story.append(Paragraph("&bull; Initiated and led survey/qualitative research (200+ employees) on barriers to voice, yielding 10-point score increase.", body_style))
 
     # INDUSTRY EXPERIENCE
@@ -164,12 +166,12 @@ def generate_pdf():
     
     story.append(Paragraph("Restaurant Brands International <i>(Zug, Switzerland)</i>", item_header))
     story.append(Paragraph("Manager (Marketing Analytics / Media Lead & Brand Culture) <font color='#4a5568'>&nbsp;|&nbsp; 09/2023 - 06/2026</font>", item_subheader))
-    story.append(Paragraph("&bull; Designed and led mixed-methods research combining surveys, focus groups, and A/B experiments. Promoted twice in two years.", body_style))
+    story.append(Paragraph("&bull; Designed and led mixed-methods research on branding and consumer behavior combining surveys, focus groups, and A/B experiments. Promoted twice in two years.", body_style))
     
     story.append(Spacer(1, 4))
     story.append(Paragraph("Amazon UK <i>(Edinburgh, UK)</i>", item_header))
     story.append(Paragraph("Operations and Logistics Intern <font color='#4a5568'>&nbsp;|&nbsp; 06/2021 - 08/2021</font>", item_subheader))
-    story.append(Paragraph("&bull; Optimized fulfillment shift scheduling using Python and Excel. Awarded 'Amazon Intern Project of the Month' in EMEA.", body_style))
+    story.append(Paragraph("&bull; Optimized fulfillment shift scheduling using Python and R. Awarded 'Amazon Intern Project of the Month' in EMEA.", body_style))
     
     story.append(Spacer(1, 4))
     story.append(Paragraph("Cyprus National Guard <i>(Nicosia, Cyprus)</i>", item_header))
@@ -181,7 +183,7 @@ def generate_pdf():
     story.append(Spacer(1, 4))
     story.append(Paragraph("<b>Data Analysis & Statistics:</b> Regression, ANOVA, Causal Inference, A/B Testing", skills_body_style))
     story.append(Paragraph("<b>Programming & Tools:</b> SQL, R, Python, Power BI, Stata, Wolfram Mathematica", skills_body_style))
-    story.append(Paragraph("<b>Languages:</b> Greek (Native), English (Fluent), Spanish (Intermediate)", skills_body_style))
+    story.append(Paragraph("<b>Languages:</b> Greek (Native), English (Fluent)", skills_body_style))
     
     doc.build(story)
     print("PDF CV generated successfully at assets/cv_alexandros_aristidou.pdf")
